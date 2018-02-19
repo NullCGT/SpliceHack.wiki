@@ -9,6 +9,7 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Accidentally hitting oneself with a wand of poison gas.
 * Putting on an amulet of danger when low level.
 * Throwing Gae Bulg when it is not a last resort.
+* Reading a scroll of cloning when hurt or in danger.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
