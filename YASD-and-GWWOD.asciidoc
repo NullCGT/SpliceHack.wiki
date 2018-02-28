@@ -1,7 +1,7 @@
 Because this is a variant of nethack, some of the additions are rather dangerous, and can result in YASD (Yet Another Stupid Death). This page spoils some of the most notable. Please note that this is not a complete list, and that it does not include spoiilers for _why_ any of these are a Bad Idea.
 
 ## New Common YASDs
-* Attempting to engage a void dragon in melee.
+* Attempting to engage any elder dragon in melee.
 * #Offering while wielding a cursed bone knife.
 * #Invoking an artifact called the King in Yellow.
 * Reading the King in Yellow, although this will not cause an immediate loss, and may have some benefits.
@@ -10,11 +10,12 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Putting on an amulet of danger when low level.
 * Throwing Gae Bulg when it is not a last resort.
 * Reading a scroll of cloning when hurt or in danger.
+* Not giving your lion some space after you just tamed them with catnip.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
 ## New Potential GWWOD Moments
 * Monsters can use a larger number of items, including wands of cancellation. This should not cancel the inventory of the player, however.
 * In a controversial change, monsters will make wishes if they have access to a wish-granting item. This can result in some... unfortunate situations.
-* It is _possible_ that a monster wielding Gae Bulg picks up a new artifact and unequips Gae Bulg. There is then an _extremely_ small chance that they might decide to hurl Gae Bulg at the player, which could potentially kill them instantly on hit. The chances of this happening are ridiculously low, however, and would require facing a monster equipped with multiple artifacts.
+* It is _possible_ that a monster wielding Gae Bulg picks up a new artifact and unequips Gae Bulg. There is then an _extremely_ small chance that they might decide to hurl Gae Bulg at the player, which could potentially kill them instantly on hit. The chances of this happening are impossibly low, however. Let me know if this happens, as I would be quite impressed.
 * Being jumped by a void dragon.
