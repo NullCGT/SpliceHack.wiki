@@ -1,6 +1,7 @@
 Because this is a variant of nethack, some of the additions are rather dangerous, and can result in YASD (Yet Another Stupid Death). This page spoils some of the most notable. Please note that this is not a complete list, and that it does not include spoiilers for _why_ any of these are a Bad Idea.
 
 ## New Common YASDs
+* In general, blindly reading scrolls is a little more dangerous than in vanilla. The aligned scrolls in particular can easily wreck your game.
 * Attempting to engage any elder dragon in melee.
 * #Offering while wielding a cursed bone knife.
 * #Invoking an artifact called the King in Yellow.
