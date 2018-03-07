@@ -1,4 +1,4 @@
-Because this is a variant of nethack, some of the additions are rather dangerous, and can result in YASD (Yet Another Stupid Death). This page spoils some of the most notable. Please note that this is not a complete list, and that it does not include spoiilers for _why_ any of these are a Bad Idea.
+Because this is a variant of nethack, some of the additions are rather dangerous, and can result in YASD (Yet Another Stupid Death). This page spoils some of the most notable. Please note that this is not a complete list, and that it does not include spoiilers for _why_ any of these are a Bad Idea. Some of these are mentioned by the oracle, so if you want to avoid spoilers here then ask for major consultations in game.
 
 ## New Common YASDs
 * In general, blindly reading scrolls is a little more dangerous than in vanilla. The aligned scrolls in particular can easily wreck your game.
@@ -12,6 +12,7 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Throwing Gae Bulg when it is not a last resort.
 * Reading a scroll of cloning when hurt or in danger.
 * Not giving your lion some space after you just tamed them with catnip.
+* Changing to animal form as a lycanthrope in a place where there are guards.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
