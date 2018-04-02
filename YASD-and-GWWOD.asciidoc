@@ -11,9 +11,11 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Putting on an amulet of danger when low level.
 * Throwing Gae Bulg when it is not a last resort.
 * Reading a scroll of cloning when hurt or in danger.
-* Not giving your lion some space after you just tamed them with catnip.
+* Not giving your new pet lion some space after you just tamed them with catnip.
 * Changing to animal form as a lycanthrope in a place where there are guards.
 * Attacking a volatile mushroom.
+* Attacking a porcupine when at low health.
+* Attacking an amalgamation without checking its name first. It might be part floating eye or part cockatrice.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
