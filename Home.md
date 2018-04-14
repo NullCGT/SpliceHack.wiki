@@ -1,9 +1,9 @@
-Welcome to the GlazeHack wiki!
+Welcome to the SpliceHack wiki!
 
-The general design philosophy of GlazeHack is as follows:
-1. Provide the player with clear guides about what is different in GlazeHack, and make it as accessible as possible to vanilla players.
-2. In keeping with rule one, changes made to vanilla NetHack should be folded into GlazeHack as long as it is in active development.
-3. Additions in GlazeHack can make the game harder, but not unwinnably so, or harder to the point that the game is no longer enjoyable to a general audience. Additions can also make the game easier, but not so easy that it is no longer chalenging.
+The general design philosophy of SpliceHack is as follows:
+1. Provide the player with clear guides about what is different in SpliceHack, and make it as accessible as possible to vanilla players.
+2. In keeping with rule one, changes made to vanilla NetHack should be folded into SpliceHack as long as it is in active development.
+3. Additions in SpliceHack can make the game harder, but not unwinnably so, or harder to the point that the game is no longer enjoyable to a general audience. Additions can also make the game easier, but not so easy that it is no longer chalenging.
 4. One of the goals is to make endgame equipment and intrinsics more varied across games: Not every character should be ascending with SDSM, a cloak of MR, and Speed Boots.
 5. Similarly, the goal with adding items and monsters is to maintain the sense of magic and discovery of the early game throughout the entirety of the quest for ascension. Even in Gehennom, the player should still be discovering unidentified items and running into monsters they have not seen before.
 
