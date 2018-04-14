@@ -1,4 +1,3 @@
-GlazeHack folds in several patches. These patches are:
+SpliceHack currently folds in the following patches:
 
-* [The Underground Rivers Patch](https://bilious.alt.org/?194), by Pasi Kallinen
-* [The Grudge Patch](https://bilious.alt.org/?62), by Nephi
+* [The Grudge Patch](https://bilious.alt.org/?62), by Nephi. Updated for 3.6.0 and heavily expanded.
