@@ -16,11 +16,13 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Attacking a volatile mushroom.
 * Attacking a porcupine when at low health.
 * Attacking an amalgamation without checking its name first. It might be part floating eye or part cockatrice.
+* Drinking directly out of a furnace if you do not like lava.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
 ## New Potential GWWOD Moments
-* Monsters can use a larger number of items, including wands of cancellation. This should not cancel the inventory of the player, however.
+* Monsters can use a larger number of items, which includes some fairly nasty ones.
 * In a controversial change, monsters will make wishes if they have access to a wish-granting item. This can result in some... unfortunate situations.
 * It is _possible_ that a monster wielding Gae Bulg picks up a new artifact and unequips Gae Bulg. There is then an _extremely_ small chance that they might decide to hurl Gae Bulg at the player, which could potentially kill them instantly on hit. The chances of this happening are impossibly low, however. Let me know if this happens, as I would be quite impressed.
 * Being jumped by a void dragon.
+* Given that monsters can sacrifice corpses at coaligned altars, some very weird situations can occur, some of which may be unfair.
