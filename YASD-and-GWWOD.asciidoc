@@ -17,6 +17,7 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Attacking a porcupine when at low health.
 * Attacking an amalgamation without checking its name first. It might be part floating eye or part cockatrice.
 * Drinking directly out of a furnace if you do not like lava.
+* Engrave testing a wand when at low health. It might be a wand of poison gas or a wand of wonder.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
