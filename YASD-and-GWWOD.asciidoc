@@ -7,7 +7,6 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * #Invoking an artifact called the King in Yellow.
 * Reading the King in Yellow, although this will not cause an immediate loss, and may have some benefits.
 * Engraving "The Yellow Sign" inside a shop. Alternatively, engraving "The Yellow Sign" in most situations.
-* Accidentally hitting oneself with a wand of poison gas.
 * Putting on an amulet of danger when low level.
 * Throwing Gae Bulg when it is not a last resort.
 * Reading a scroll of cloning when hurt or in danger.
@@ -17,7 +16,7 @@ Because this is a variant of nethack, some of the additions are rather dangerous
 * Attacking a porcupine when at low health.
 * Attacking an amalgamation without checking its name first. It might be part floating eye or part cockatrice.
 * Drinking directly out of a furnace if you do not like lava.
-* Engrave testing a wand when at low health. It might be a wand of poison gas or a wand of wonder.
+* Engrave testing a wand when at low health.
 
 I have tried to avoid situations that may be particularly "unfair" to the player, but this variant does introduce a few. This is not a complete list.
 
