@@ -10,6 +10,7 @@ These features will likely make an appearance in a future version of SpliceHack.
 * **Claws:** A weapon that uses the bare-handed skill.
 
 ## Monsters
+* **Rewrite Amalgamations and Bad Clones:** Amalgamations and Bad Clones are incredibly unstable, crash all the time, and are frankly not terribly interesting. Unless there are protests, I plan on making them unique monsters, instead of making them a combination of two at once.
 * **Giant Slug (w):** A very slow monster that can burrow, has a passive acid attack, and can spit acid.
 * **Cremater (@):** A monster that wanders around torching corpses. I like monsters that interact with corpses, like the Avatar of Akasha.
 * **Psionic Sphere (e):** A sphere that explodes to deal psionic damage.
