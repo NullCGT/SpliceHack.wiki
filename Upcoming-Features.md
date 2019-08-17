@@ -10,7 +10,6 @@ These features will likely make an appearance in a future version of SpliceHack.
 * **Claws:** A weapon that uses the bare-handed skill.
 
 ## Monsters
-* **Rewrite Amalgamations and Bad Clones:** Amalgamations and Bad Clones are incredibly unstable, crash all the time, and are frankly not terribly interesting. Unless there are protests, I plan on making them unique monsters, instead of making them a combination of two at once.
 * **Giant Slug (w):** A very slow monster that can burrow, has a passive acid attack, and can spit acid.
 * **Cremater (@):** A monster that wanders around torching corpses. I like monsters that interact with corpses, like the Avatar of Akasha.
 * **Psionic Sphere (e):** A sphere that explodes to deal psionic damage.
@@ -19,7 +18,6 @@ These features will likely make an appearance in a future version of SpliceHack.
 
 ## Gameplay
 * **Monster Hallucination:** Track hallucination for monsters. While hallucinating, monsters will be treated as being under the effects of conflict, and will occasionally do things such as "stumble about" or "cackle insanely."
-* **Fungi Growth:** As suggested by aosdict, fungi will be able to grow up into mold warriors, if they somehow manage to gain enough levels.
 * **Splicing:** Some sort of technique or item which allows the player to "soul splice" with a monster, giving them abilities or techniques based on what monster they spliced with. Most will be randomly generated, but some monsters will have special effects when spliced. Giving players this option will allow for more dynamic endgame builds, and also incentivize the player to go after monsters with powerful splices.
 
 ## Techniques
