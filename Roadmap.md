@@ -22,3 +22,4 @@
 - Petting dogs?
 - Additional flavor text and content that caters to roleplayers?
 - UI improvements?
+- Stealth system?
