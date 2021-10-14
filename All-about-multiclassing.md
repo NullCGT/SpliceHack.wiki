@@ -18,3 +18,7 @@ Original commit: https://github.com/NullCGT/SpliceHack/commit/88c831c
 
 * might be groovy for your original, first role to have a bit more meaning. In part because your ascension dumplog will generally say you are a Valk if your first level was valk. Keeping one role perk might be nice?
   * if you want clerics to keep their buc-testing ability for instance, it would need to check `original_role` where it currently checks to see that you're currently `PM_CLERIC`.
+
+## Questions
+
+* does riding get treated specially? it looks like it might get treated specially.
