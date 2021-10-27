@@ -22,3 +22,4 @@ Original commit: https://github.com/NullCGT/SpliceHack/commit/88c831c
 ## Questions
 
 * does riding get treated specially? it looks like it might get treated specially.
+* how do species skills interact with this system? like as a merfolk with trident skill.
